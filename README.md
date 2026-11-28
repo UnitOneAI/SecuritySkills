@@ -1,5 +1,9 @@
 # Security Skills for AI Coding Agents
 
+<!-- yarkr:badges:start -->
+[![Indexed on Yarkr](https://api.yarkr.com/functions/v1/api/api/v1/badges/repos/UnitOneAI/SecuritySkills/version.svg)](https://yarkr.com/arks/unitoneai/securityskills)
+<!-- yarkr:badges:end -->
+
 **Drop structured security skills into your AI coding agent. Get instant, framework-grounded security expertise.**
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
@@ -64,6 +68,40 @@ kiro spec --skill skills/ai-security/llm-top-10/SKILL.md
 ```
 
 Each skill is a directory with `SKILL.md` as the entrypoint, following the [Agent Skills](https://agentskills.io) open standard. Claude Code discovers skills automatically; other tools can load them by path.
+
+<!-- yarkr:install:start -->
+## Install with Yarkr
+
+This repo is indexed on [Yarkr](https://yarkr.com/arks/unitoneai/securityskills) as the ark [unitoneai/securityskills](https://yarkr.com/arks/unitoneai/securityskills), so its skills install into Claude Code, Codex, Cursor and other agent harnesses with one command.
+
+### CLI
+
+Install the whole ark, which Yarkr keeps equal to this repo:
+
+```bash
+npx yarkr-cli sync unitoneai/securityskills
+```
+
+Or add individual skills:
+
+```bash
+npx yarkr-cli add skill:unitoneai/securityskills/access-review
+npx yarkr-cli add skill:unitoneai/securityskills/agent-security
+npx yarkr-cli add skill:unitoneai/securityskills/agentic-top-10
+```
+
+No Node.js? `curl -fsSL https://yarkr.com/install.sh | sh` (macOS, Linux) or `irm https://yarkr.com/install.ps1 | iex` (Windows PowerShell) installs `yarkr` as a standalone binary; then type `yarkr` in place of `npx yarkr-cli`.
+
+### MCP
+
+Connect your agent to the ark over MCP:
+
+```bash
+npx yarkr-cli mcp add unitoneai/securityskills
+```
+
+Or point any MCP client at `https://api.yarkr.com/functions/v1/api/mcp/o/unitoneai/securityskills`.
+<!-- yarkr:install:end -->
 
 ## Skill format
 
